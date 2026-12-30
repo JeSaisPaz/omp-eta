@@ -1,0 +1,17 @@
+{
+  "name": "omp-eta",
+  "version": "0.1.0",
+  "description": "Evidence-grounded ETA, critical-path calculator, and ultra-minimal inline SVG Gantt timeline skill for Oh My Pi.",
+  "license": "SEE LICENSE IN LICENSE",
+  "repository": "github:JeSaisPaz/omp-eta",
+  "files": [
+    "plugin.json",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "bun test"
+  },
+  "omp": {}
+}

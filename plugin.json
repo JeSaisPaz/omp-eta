@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "omp-eta",
+  "version": "0.1.0",
+  "description": "Evidence-grounded ETA, critical-path calculator, and ultra-minimal inline SVG Gantt timeline skill for Oh My Pi.",
+  "author": {
+    "name": "JeSaisPaz"
+  },
+  "repository": "https://github.com/JeSaisPaz/omp-eta",
+  "license": "LicenseRef-MITNC-1.0",
+  "keywords": [
+    "omp",
+    "oh-my-pi",
+    "eta",
+    "critical-path",
+    "gantt",
+    "svg",
+    "skill"
+  ]
+}
